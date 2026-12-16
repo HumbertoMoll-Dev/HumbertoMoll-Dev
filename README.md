@@ -1,20 +1,53 @@
-# Olá, eu sou o Humberto 👋
+# > HUMBERTO MOLLEMBERG
+**Computer Architecture (RISC-V) • RTL / Verilog • C++17 • OpenCL • Python**
 
-Sou estudante do Ensino Fundamental II e entusiasta de tecnologia de baixo e alto nível. Tenho domínio em **arquitetura de chips e hardware**, e atualmente estou focado em aprender **Python**, **C++** e desenvolvimento **Front-end**.
+> *"Explorando desde a arquitetura do silício até sistemas inteligentes de alto desempenho."*
 
-## 🛠️ Conhecimentos & Estudos
+📫 **Contato:** [contato@humberto.dev](mailto:HumbertoMollemberg@proton.me)
 
-* **Hardware & Baixo Nível:** Arquitetura de Chips, Organização de Computadores e Hardware em geral.
-* **Linguagens & APIs:** C++17, OpenCL, Python, JavaScript, HTML e CSS.
+---
 
-## 🚀 Projetos em Destaque
+### 👨‍💻 Quem Sou & O Que Faço
 
-* **[NexCore X1](https://github.com)** — Projeto focado em arquitetura de processamento e hardware.
-* **[CPUandGPU pipeline](https://github.com)** — Pipeline experimental de processamento vetorial híbrido (CPU + GPU) em C++17 e Python, utilizando fila SPSC e OpenCL.
-* **[Ai](https://github.com)** — Projeto de inteligência artificial e automação com integração para Office/Adobe usando Python e JavaScript.
+Sou estudante do **Ensino Fundamental II** e desenvolvedor focado em **engenharia de baixo e alto nível**. Projeto arquiteturas de processadores (**RISC-V 64-bit**), hardware em **Verilog (RTL)**, computação heterogênea (**CPU + GPU com OpenCL**) e automação inteligente com **Python** e **desenvolvimento Web**.
 
-## 📫 Contato
+```yaml
+Perfil:
+  Nome: "Humberto Mollemberg"
+  Foco: "Arquitetura de Chips, Sistemas Paralelos & Automação"
+  Stack: ["RISC-V RV64GC", "Verilog RTL", "C++17", "OpenCL", "Python", "JS/HTML/CSS"]
+  Projeto_Principal: "NexCore X1™ (64-bit Superscalar RISC-V CPU)"
+```
 
-* **GitHub:** [@HumbertoMoll-Dev](https://github.com)
-* **E-mail:** [HumbertoMollemberg@proton.me](mailto:HumbertoMollemberg@proton.me)
+---
 
+### 🛠️ Tecnologias & Áreas
+
+| Camada | Tecnologias & Conceitos |
+| :--- | :--- |
+| ** Hardware & Silício** | `RISC-V (RV64GC)` • `RVV 512-bit` • `Verilog (RTL)` • `Arquitetura Harvard` • `Pipeline Superescalar` |
+| ** Baixo Nível & Paralelismo** | `C++17` • `OpenCL` • `Filas SPSC Lock-Free` • `Processamento Vetorial Híbrido` • `API C Assíncrona` |
+| ** Software & Automação** | `Python` • `Office Add-ins (manifest.xml)` • `Automação Adobe` • `Scripts de Verificação` |
+| ** Front-End Web** | `JavaScript` • `HTML5` • `CSS3` |
+
+---
+
+### 🚀 Meus Repositórios
+
+| Repositório | O Que É | Stack |
+| :--- | :--- | :--- |
+| **[ NexCore X1™](https://github.com/HumbertoMoll-Dev/NexCore-X1)** | Arquitetura experimental de CPU RISC-V 64-bit superescalar (`4 IPC`) com pipeline de 13 estágios, extensão vetorial **RVV 512-bit** e arquitetura Harvard. | `RISC-V` `Verilog` `RTL` |
+| **[ CPU & GPU Pipeline](https://github.com/HumbertoMoll-Dev/CPUandGPU-pipeline-)** | Motor vetorial híbrido (v2.2.0) com fila circular **SPSC**, divisão dinâmica de lotes (`≥ 8.192` valores) entre CPU e **OpenCL**, e API C assíncrona. | `C++17` `OpenCL` `Python` |
+| **[ AI Office & Adobe](https://github.com/HumbertoMoll-Dev/Ai)** | Add-in e automação inteligente com painel dedicado (`taskpane.html`) integrado aos pacotes **Microsoft Office** e **Adobe**. | `Python` `JavaScript` `HTML/CSS` |
+
+---
+
+### 📈 Foco Atual
+
+- [x] **NexCore X1:** Especificação da arquitetura (`White Paper REV 4.0`) e `ALU 64-bit` validada em Verilog
+- [x] **CPU & GPU Pipeline v2.2.0:** API assíncrona (`submeterGeometria` / `coletarGeometria`) e execução híbrida estabilizadas
+- [ ] **NexCore X1 RTL:** Desenvolvimento do `Register File (32x64-bit)`, `Program Counter` e `RV64 Decoder`
+
+---
+
+*Construindo do hardware ao software — **HumbertoMoll-Dev***
